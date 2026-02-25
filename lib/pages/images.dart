@@ -1,3 +1,5 @@
+import 'dart:io' show File;
+
 import 'package:flutter/material.dart';
 import 'package:semester6mad/main.dart';
 
@@ -10,12 +12,12 @@ class ImagesPage extends StatelessWidget {
       body: Center(
         child: Column(
           children: [
-            Image(
-              image: NetworkImage(
-                "https://www.w3schools.com/w3css/img_lights.jpg",
+            Image.asset("assets/ferrari.jpeg"),
+            Image.file(
+              File(
+                "C:\\Users\\manan\\Desktop\\temp\\Screenshot 2026-02-11 010633.png",
               ),
             ),
-            Image.asset("assets/images/ferrari.jpg"),
           ],
         ),
       ),

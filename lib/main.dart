@@ -2,6 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:semester6mad/pages/images.dart';
 import 'package:semester6mad/pages/stateful.dart';
 import 'package:semester6mad/pages/statefulcheckbox.dart';
+import 'package:semester6mad/pages/practiseQuestion1.dart';
+import 'package:semester6mad/pages/practiseQuestion2.dart';
+import 'package:semester6mad/pages/PractiseQuestion3.dart';
+import 'package:semester6mad/pages/PractiseQuestion4.dart';
+import 'package:semester6mad/pages/PractiseQuestion5.dart';
 
 void main() => runApp(const MyApp());
 
@@ -64,6 +69,46 @@ class AppDrawer extends StatelessWidget {
             onTap: () => Navigator.pushReplacement(
               context,
               MaterialPageRoute(builder: (c) => const StatefulPageCheckbox()),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.calculate),
+            title: const Text("Practice Question 1"),
+            onTap: () => Navigator.pushReplacement(
+              context,
+              MaterialPageRoute(builder: (c) => const Entrykeys()),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.calculate),
+            title: const Text("Practice Question 2"),
+            onTap: () => Navigator.pushReplacement(
+              context,
+              MaterialPageRoute(builder: (c) => PractiseQuestion2()),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.calculate),
+            title: const Text("Practice Question 3"),
+            onTap: () => Navigator.pushReplacement(
+              context,
+              MaterialPageRoute(builder: (c) => Practisequestion3()),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.calculate),
+            title: const Text("Practice Question 4"),
+            onTap: () => Navigator.pushReplacement(
+              context,
+              MaterialPageRoute(builder: (c) => Practisequestion4()),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.calculate),
+            title: const Text("Practice Question 5"),
+            onTap: () => Navigator.pushReplacement(
+              context,
+              MaterialPageRoute(builder: (c) => Practisequestion5()),
             ),
           ),
         ],
